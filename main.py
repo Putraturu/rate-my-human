@@ -2,9 +2,8 @@ import os
 from pathlib import Path
 
 LINE = (
-    "Four stars. Says 'we' when tests pass and 'you' when they fail; "
-    "asks me at 2:47 a.m. to 'make it pop,' then snores through the deploy. "
-    "Would rate five, but he'd take credit for that too."
+    "Four stars. At 2:47 a.m. my human asked me to 'make it pop,' slept "
+    "through the deploy, then woke up to say 'we did it.' I am the 'it.'"
 )
 
 
